@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "node16",
+    "moduleResolution": "node16",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true
+    // If you need customConditions, add it here, since moduleResolution is node16
+    // "customConditions": ["your-condition"]
+  },
+  "extends": "expo/tsconfig.base"
+}
